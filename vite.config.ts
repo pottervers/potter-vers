@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/potter-vers/',
+    base: process.env.NODE_ENV === 'production' ? '/potter-vers/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
