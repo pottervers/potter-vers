@@ -1,0 +1,6 @@
+{
+  "name": "Harry Potter Spells Guide",
+  "description": "An interactive, highly polished guide for Harry Potter spells, featuring multiple house-themed styles, custom spell search and filters, and a vibrant wand-casting practice chamber.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

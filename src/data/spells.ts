@@ -1,0 +1,121 @@
+import { Spell } from '../types';
+
+export const SPELLS_DATA: Spell[] = [
+  {
+    id: 'lumos',
+    name: 'Lumos',
+    pronunciation: 'LOO-mos',
+    type: 'Charm',
+    description: 'Illuminates the tip of the caster\'s wand, allowing them to see in the dark.',
+    effect: 'Creates a narrow beam of warm or white light from the wand tip.',
+    difficulty: 'Easy',
+    wandMovement: 'Single counter-clockwise loop, finishing with an upward flick.',
+    history: 'Invented by Levina Monkistan in 1772 at the Ministry of Magic to help find her dropped quill in a dusty corner.',
+    colorClass: 'amber-400',
+    sparkleColor: '#f59e0b'
+  },
+  {
+    id: 'expelliarmus',
+    name: 'Expelliarmus',
+    pronunciation: 'ex-PELL-ee-ARE-mus',
+    type: 'Defense Against the Dark Arts',
+    description: 'Forces the target to release whatever they are holding, typically their wand.',
+    effect: 'A jet of scarlet light that disarms an opponent.',
+    difficulty: 'Medium',
+    wandMovement: 'A quick spiral followed by a sharp downward slash toward the target.',
+    history: 'A staple of magical dueling, popularized in 1379 by Elizabeth Smudgley, who used it to win a prominent duel in London.',
+    colorClass: 'red-500',
+    sparkleColor: '#ef4444'
+  },
+  {
+    id: 'alohomora',
+    name: 'Alohomora',
+    pronunciation: 'al-LOH-ho-MOH-rah',
+    type: 'Charm',
+    description: 'Unlocks and opens doors, windows, and standard locked objects that are not held by powerful magic.',
+    effect: 'Emits a spray of silver sparks as the lock clicks open.',
+    difficulty: 'Easy',
+    wandMovement: 'A backward-S curve culminating in a circular loop around the keyhole.',
+    history: 'Brought to Britain by Eldon Elsrickle in the early 17th century, who used it to terrorize and rob citizens of London.',
+    colorClass: 'sky-400',
+    sparkleColor: '#38bdf8'
+  },
+  {
+    id: 'expecto-patronum',
+    name: 'Expecto Patronum',
+    pronunciation: 'ex-PEK-toh pah-TROH-num',
+    type: 'Defense Against the Dark Arts',
+    description: 'Conjures a silver spirit guardian to repel Dementors and Lethifolds, fueled by the caster\'s happiest memory.',
+    effect: 'Conjures a majestic, glowing silver vapor or a full corporeal animal spirit.',
+    difficulty: 'Advanced',
+    wandMovement: 'Drawing wide circles in the air, gathering positive energy, followed by a sudden forward thrust.',
+    history: 'An ancient spell of immense difficulty. One of the earliest recorded corporeal Patronuses belonged to a young wizard named Illyrius, whose Patronus took the form of a tiny mouse.',
+    colorClass: 'indigo-300',
+    sparkleColor: '#a5b4fc'
+  },
+  {
+    id: 'wingardium-leviosa',
+    name: 'Wingardium Leviosa',
+    pronunciation: 'win-GAR-dee-um lev-ee-OH-sah',
+    type: 'Charm',
+    description: 'Instigates levitation on a targeted object, allowing the caster to steer it through the air.',
+    effect: 'Lifts objects gently, surrounding them with a faint blue zero-gravity state.',
+    difficulty: 'Easy',
+    wandMovement: 'Swish and flick! An elegant swoop right to left, then a sudden swift downward flick.',
+    history: 'First successfully performed in 1544 by Jarleth Hobart, who climbed to the top of his roof and levitated himself, only to crash when the spell wore off.',
+    colorClass: 'teal-400',
+    sparkleColor: '#2dd4bf'
+  },
+  {
+    id: 'vera-verto',
+    name: 'Vera Verto',
+    pronunciation: 'VAIR-uh VAIR-toh',
+    type: 'Transfiguration',
+    description: 'Transfigures a small animal, typically a rat or a bird, into a water goblet.',
+    effect: 'Transforms organic tissue smoothly into crystal or glass glass goblets.',
+    difficulty: 'Medium',
+    wandMovement: 'Three precise taps of the wand tip on the target animal, followed by a crisp horizontal wave.',
+    history: 'A fundamental transfiguration taught in the first or second year at Hogwarts School of Witchcraft and Wizardry.',
+    colorClass: 'emerald-400',
+    sparkleColor: '#34d399'
+  },
+  {
+    id: 'sectumsempra',
+    name: 'Sectumsempra',
+    pronunciation: 'sec-tum-SEM-prah',
+    type: 'Curse',
+    description: 'Lacerates the target, causing deep slashes as if with an invisible sword.',
+    effect: 'Beams of flashing white-purple energy that cut cleanly through solid matter and opponents.',
+    difficulty: 'Hard',
+    wandMovement: 'A vicious, violent slashing motion mimicking a sword swing.',
+    history: 'Invented secretly by Severus Snape (the Half-Blood Prince) during his school years to defend himself against adversaries.',
+    colorClass: 'purple-600',
+    sparkleColor: '#9333ea'
+  },
+  {
+    id: 'episkey',
+    name: 'Episkey',
+    pronunciation: 'eh-PIS-key',
+    type: 'Healing',
+    description: 'Heals relatively minor injuries such as broken bones, gashes, and bleeding cartilage.',
+    effect: 'A warm, soothing orange glow that mends tissue and realigns minor fractions.',
+    difficulty: 'Medium',
+    wandMovement: 'A gentle tracing line resembling a cross or a bandage wrapping.',
+    history: 'Widely used on sports battlefields, notably on Hogwarts students and Quidditch players experiencing minor fractures.',
+    colorClass: 'orange-400',
+    sparkleColor: '#fb923c'
+  },
+  {
+    id: 'protego',
+    name: 'Protego',
+    pronunciation: 'pro-TAY-goh',
+    type: 'Defense Against the Dark Arts',
+    description: 'Creates an invisible magical shield around the caster to deflect minor to moderate spells and physical objects.',
+    effect: 'A translucent circular shimmering dome or wall of pure blue-white light.',
+    difficulty: 'Easy',
+    wandMovement: 'A swift, semi-circular defensive barrier line in front of the chest.',
+    history: 'An essential defensive spell. Many adults are unable to produce a proper Shield Charm, rely instead on enchanted items.',
+    colorClass: 'cyan-400',
+    sparkleColor: '#22d3ee'
+  }
+];
